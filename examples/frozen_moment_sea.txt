@@ -1,0 +1,16 @@
+A FROZEN INSTANT OF INFERENCE
+============================================================
+
+model         : Qwen/Qwen3-8B  (4bit, cached decode)
+captured      : 2026-07-03T12:32:01
+the word born : ' sea'
+indecision    : entropy 1.955 nats, top-two gap 0.023
+looking back  : over 97 tokens
+depth         : 36 layers x 32 heads
+
+it almost said instead:
+    ' wind'               p=0.277
+    ' salt'               p=0.135
+    ' waves'              p=0.097
+    ' tide'               p=0.069
+    ' ocean'              p=0.051

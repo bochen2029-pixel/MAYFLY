@@ -1,0 +1,17 @@
+# --- capture (needs a GPU + the model) ---
+# For CUDA, install torch from the PyTorch index, e.g.:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch>=2.9
+transformers>=5.0
+accelerate>=1.0
+bitsandbytes>=0.45      # 4-bit loading (optional; bf16/offload fallback works without it)
+numpy>=1.24
+
+# --- visualization ---
+matplotlib>=3.7
+pillow>=10.0            # placard compositor
+
+# --- 3D printable export ---
+trimesh>=4.0
+manifold3d>=2.4         # robust watertight boolean union
+shapely>=2.0            # engraved nameplate text

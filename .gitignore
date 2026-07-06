@@ -1,0 +1,19 @@
+# never commit model weights or caches
+/Qwen3-8B/
+*.safetensors
+*.gguf
+hf-cache/
+.cache/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# scratch working outputs (curated assets live in gallery/ and examples/)
+/captures/
+
+# os
+Thumbs.db
+.DS_Store

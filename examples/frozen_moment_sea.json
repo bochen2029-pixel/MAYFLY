@@ -1,0 +1,352 @@
+{
+  "artifact": "frozen-inference-moment",
+  "created": "2026-07-03T12:32:01",
+  "model_id": "Qwen/Qwen3-8B",
+  "load_mode": "4bit",
+  "decode_path": "cached",
+  "system_prompt": "You are a novelist with a painter's eye. Answer in a single, unbroken, vivid sentence, rich with color and mood.",
+  "user_prompt": "Describe the moment a slow storm breaks over an abandoned seaside city at dusk.",
+  "prompt_len": 59,
+  "generated_index": 38,
+  "select_metric": "vivid",
+  "newborn_token": " sea",
+  "newborn_token_id": 9396,
+  "entropy": 1.9545835256576538,
+  "top2_gap": 0.022534668445587158,
+  "attn_spread": 3.7447750568389893,
+  "kv_len": 97,
+  "num_layers": 36,
+  "num_heads": 32,
+  "hidden_size": 4096,
+  "intermediate_size": 12288,
+  "vocab_size": 151936,
+  "topk": [
+    {
+      "token": " sea",
+      "id": 9396,
+      "p": 0.2998577356338501
+    },
+    {
+      "token": " wind",
+      "id": 9956,
+      "p": 0.27732306718826294
+    },
+    {
+      "token": " salt",
+      "id": 12021,
+      "p": 0.13515648245811462
+    },
+    {
+      "token": " waves",
+      "id": 16876,
+      "p": 0.09734955430030823
+    },
+    {
+      "token": " tide",
+      "id": 41938,
+      "p": 0.06903117150068283
+    },
+    {
+      "token": " ocean",
+      "id": 17951,
+      "p": 0.05129960924386978
+    },
+    {
+      "token": " t",
+      "id": 259,
+      "p": 0.011094318702816963
+    },
+    {
+      "token": " drowned",
+      "id": 73895,
+      "p": 0.009638911113142967
+    },
+    {
+      "token": " dying",
+      "id": 22273,
+      "p": 0.006223348435014486
+    },
+    {
+      "token": " l",
+      "id": 326,
+      "p": 0.004771606996655464
+    },
+    {
+      "token": " pale",
+      "id": 27539,
+      "p": 0.0046976301819086075
+    },
+    {
+      "token": " salty",
+      "id": 73875,
+      "p": 0.00462480029091239
+    },
+    {
+      "token": " surf",
+      "id": 20269,
+      "p": 0.004553099162876606
+    },
+    {
+      "token": " br",
+      "id": 1411,
+      "p": 0.0031292964704334736
+    },
+    {
+      "token": " restless",
+      "id": 88258,
+      "p": 0.003080780850723386
+    },
+    {
+      "token": " moon",
+      "id": 17788,
+      "p": 0.002150731859728694
+    },
+    {
+      "token": " fading",
+      "id": 58517,
+      "p": 0.002052242634817958
+    },
+    {
+      "token": "浪",
+      "id": 99964,
+      "p": 0.001151203759945929
+    },
+    {
+      "token": " water",
+      "id": 3015,
+      "p": 0.0009395851520821452
+    },
+    {
+      "token": " g",
+      "id": 342,
+      "p": 0.0009106771321967244
+    },
+    {
+      "token": " once",
+      "id": 3055,
+      "p": 0.0008555019740015268
+    },
+    {
+      "token": " crashing",
+      "id": 45474,
+      "p": 0.0007549778674729168
+    },
+    {
+      "token": " mourn",
+      "id": 59134,
+      "p": 0.0007317496347241104
+    },
+    {
+      "token": " last",
+      "id": 1537,
+      "p": 0.0005879773525521159
+    },
+    {
+      "token": " scent",
+      "id": 40366,
+      "p": 0.00040411052759736776
+    },
+    {
+      "token": " cob",
+      "id": 33828,
+      "p": 0.000373741117073223
+    },
+    {
+      "token": " horizon",
+      "id": 34074,
+      "p": 0.00034565405803732574
+    },
+    {
+      "token": " Atlantic",
+      "id": 22375,
+      "p": 0.00032982538687065244
+    },
+    {
+      "token": " broken",
+      "id": 10865,
+      "p": 0.0003247119311708957
+    },
+    {
+      "token": " ch",
+      "id": 521,
+      "p": 0.000314721604809165
+    },
+    {
+      "token": " ghost",
+      "id": 19866,
+      "p": 0.0003098422894254327
+    },
+    {
+      "token": " dark",
+      "id": 6319,
+      "p": 0.0002650221576914191
+    },
+    {
+      "token": " shore",
+      "id": 30184,
+      "p": 0.0002568682830315083
+    },
+    {
+      "token": " long",
+      "id": 1293,
+      "p": 0.0002528859185986221
+    },
+    {
+      "token": " seaw",
+      "id": 66229,
+      "p": 0.00024130541714839637
+    },
+    {
+      "token": " shattered",
+      "id": 55367,
+      "p": 0.0002338812337256968
+    },
+    {
+      "token": " foam",
+      "id": 31083,
+      "p": 0.00021630477567669004
+    },
+    {
+      "token": " air",
+      "id": 3720,
+      "p": 0.00020964976283721626
+    },
+    {
+      "token": " crash",
+      "id": 9920,
+      "p": 0.00019389434601180255
+    },
+    {
+      "token": " black",
+      "id": 3691,
+      "p": 0.0001850152766564861
+    },
+    {
+      "token": " d",
+      "id": 294,
+      "p": 0.00017111115448642522
+    },
+    {
+      "token": " whisper",
+      "id": 34855,
+      "p": 0.00015579847968183458
+    },
+    {
+      "token": " cold",
+      "id": 9255,
+      "p": 0.00014635913248639554
+    },
+    {
+      "token": " indifferent",
+      "id": 78908,
+      "p": 0.0001271590153919533
+    },
+    {
+      "token": " dusk",
+      "id": 92885,
+      "p": 0.00011760286724893376
+    },
+    {
+      "token": " harbor",
+      "id": 56411,
+      "p": 0.00011760286724893376
+    },
+    {
+      "token": " distant",
+      "id": 28727,
+      "p": 9.903154568746686e-05
+    },
+    {
+      "token": " hollow",
+      "id": 41802,
+      "p": 8.739503391552716e-05
+    },
+    {
+      "token": " relentless",
+      "id": 59035,
+      "p": 8.470616739941761e-05
+    },
+    {
+      "token": " cracked",
+      "id": 42839,
+      "p": 8.339292253367603e-05
+    },
+    {
+      "token": " incoming",
+      "id": 19393,
+      "p": 7.475292659364641e-05
+    },
+    {
+      "token": " crumbling",
+      "id": 88317,
+      "p": 7.245302549563348e-05
+    },
+    {
+      "token": " sodium",
+      "id": 38595,
+      "p": 7.132974860724062e-05
+    },
+    {
+      "token": " twilight",
+      "id": 92622,
+      "p": 6.197235779836774e-05
+    },
+    {
+      "token": " wet",
+      "id": 14401,
+      "p": 5.686903023160994e-05
+    },
+    {
+      "token": " skeletal",
+      "id": 68297,
+      "p": 5.555165989790112e-05
+    },
+    {
+      "token": " rhythm",
+      "id": 36290,
+      "p": 5.13768864038866e-05
+    },
+    {
+      "token": " h",
+      "id": 305,
+      "p": 5.018674346501939e-05
+    },
+    {
+      "token": " washed",
+      "id": 37493,
+      "p": 4.7146084398264065e-05
+    },
+    {
+      "token": " whispers",
+      "id": 88148,
+      "p": 4.2926996684400365e-05
+    },
+    {
+      "token": " bones",
+      "id": 24854,
+      "p": 3.9392027247231454e-05
+    },
+    {
+      "token": " bru",
+      "id": 42000,
+      "p": 3.788294270634651e-05
+    },
+    {
+      "token": " forgotten",
+      "id": 24547,
+      "p": 3.729562376975082e-05
+    },
+    {
+      "token": " pounding",
+      "id": 69527,
+      "p": 3.7005382182542235e-05
+    }
+  ],
+  "array_guide": {
+    "hidden": "(num_layers+1, hidden)  residual stream, embeddings first then each layer",
+    "attention": "(num_layers, num_heads, kv_len)  this token attending back over context",
+    "neurons": "(num_layers, intermediate)  SwiGLU neuron activations, or absent",
+    "logits": "(vocab,)  raw pre-sampling logits: the uncollapsed cloud",
+    "attended_tokens": "length kv_len, maps the attention columns to words"
+  }
+}
